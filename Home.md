@@ -20,4 +20,4 @@ __Contained Files in the package__
 |`OutlineObject` (Object)  | this is a basic implementation of the outline_drawer.<br>The object holds some instance variables and can be used as a base object in your project.<br>All children of this will be able to draw themselves outlined. |
 |`shd_outline` (Shader) | this is the shader code that performs the outlining.|
 
-More Details here: [OutlineObject] [outline_drawer]
+More Details here: [[OutlineObject]] [[outline_drawer]]
