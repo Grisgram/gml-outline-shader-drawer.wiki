@@ -1,0 +1,1 @@
+[Back to Wiki Home](https://github.com/Grisgram/gml-outline-shader-drawer/wiki)
