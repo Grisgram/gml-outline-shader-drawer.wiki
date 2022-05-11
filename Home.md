@@ -16,8 +16,8 @@ When importing, a `outline-shader-drawer` group is created in the root of your p
 __Contained Files in the package__
 | File | Description |
 |-|-|
-|`outline_drawer` (Script) | this is the class that will activate the shader. |
-|`OutlineObject` (Object)  | this is a basic implementation of the outline_drawer.<br>The object holds some instance variables and can be used as a base object in your project.<br>All children of this will be able to draw themselves outlined. |
-|`shd_outline` (Shader) | this is the shader code that performs the outlining.|
+|`outline_drawer` (Script) | This is the class that will activate the shader. |
+|`OutlineObject` (Object)  | This is a basic implementation of the outline_drawer.<br>The object holds some instance variables and can be used as a base object in your project.<br>All children of this will be able to draw themselves outlined. |
+|`shd_outline` (Shader) | This is the shader code that performs the outlining.|
 
 More Details here: \[ [[OutlineObject]] \] \[ [[outline_drawer]] \]
