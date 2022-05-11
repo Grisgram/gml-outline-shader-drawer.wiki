@@ -19,3 +19,13 @@ These pictures show an _outline_strength of 5 -- with and without alpha fading.
 | No alpha fading | Active alpha fading |
 |-|-|
 |![image](https://user-images.githubusercontent.com/19487451/167878549-e1cea8a9-813e-4a68-b7c9-f051d94b5880.png)|![image](https://user-images.githubusercontent.com/19487451/167878604-0ad44568-cb0f-4d36-aff1-e2b2bf8eef83.png)|
+
+
+### Draw an object outlined
+
+```GML
+outliner.draw_object_outline();
+```
+
+This function _can_ take one parameter, the object to draw outlined. If omitted, `self` is assumed, as this function is normally invoked from the `Draw` or the `Draw GUI` events.
+If you use the outliner outside of an object, you must specify, which object to draw outlined.
