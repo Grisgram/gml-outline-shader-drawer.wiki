@@ -6,7 +6,7 @@ This object implements an `outline_drawer` and offers these instance variables:
 
 ### Code
 
-The `Create` event initializes it based on the instance variables set and also declares a `mouse_is_over` variable that will be set in the `Mouse Enter` and `Mouse Leave` events.
+The `Create` event initializes the object based on the instance variables set and also declares a `mouse_is_over` variable that will be set in the `Mouse Enter` and `Mouse Leave` events.
 
 ```GML
 outliner = new outline_drawer(0, outline_color, outline_alpha, outline_strength, outline_alpha_fading);
