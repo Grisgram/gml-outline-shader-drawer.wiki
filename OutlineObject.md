@@ -2,7 +2,7 @@ This object implements an `outline_drawer` and offers these instance variables:
 
 ![image](https://user-images.githubusercontent.com/19487451/167874850-22ba2e25-c95d-4a6d-87b7-44705dab02d4.png)
 
-> **_NOTE:_**  For performance reasons, the **maximum strength of an outline is 10**. Higher values will be ignored, and strength 10 gets drawn.
+> **_NOTE:_**  For performance reasons, the **maximum strength of an outline is 10**.<br>Higher values will be ignored, and strength 10 gets drawn.
 
 ### Code
 
