@@ -20,4 +20,4 @@ else
 	
 ```
 
-You see, it is as easy as a handful lines of code to activate outlining for any of your objects. The real magic happens of course in the `outline_drawe` and the shader itself.
+You see, it is as easy as a handful lines of code to activate outlining for any of your objects. The real magic happens of course in the `outline_drawer` and the shader itself.
