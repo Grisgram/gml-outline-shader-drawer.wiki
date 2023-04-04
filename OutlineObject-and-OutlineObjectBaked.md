@@ -1,5 +1,10 @@
+## Object hierarchy
+`OutlineObjectBaked` is a child object of `OutlineObject`, so they share the same variable definitions and behave identical.
+
+Details about the difference (in other words: What does `OutlineObjectBaked` offer more than `OutlineObject`?) at the end of the page.
+
 ## Variable definitions
-This object implements an `outline_drawer` and offers these instance variables:
+Both of these objects implement an `outline_drawer` and offer these instance variables:
 
 ![image](https://user-images.githubusercontent.com/19487451/229839363-1b0e86c5-4912-4d14-a563-5949c558c122.png)
 
@@ -21,7 +26,10 @@ On the other hand, sometimes the bbox is not as large as the entire sprite, some
 
 Depending on what you do with the sprite at runtime, you should turn this off or on. Roating/Zooming things should have it on. Sprites that only move, but don't rotate or zoom, should turn it off.
 
+## OutlineObjectBaked
+This object allows "pre-baking" of the outline effect, which means, upon creation it will render all frames of the sprite to a surface with the outline already applied. This makes creating such an object a bit slower, but gives you in return a huge performance increase when you activate the outline drawing, as the shader will not get active. All the outlines have already been drawn.
 
+In case, you change the sprite of the object at runtime and want to "bake it again" with the new sprite, this object offers a `bake()` method, which needs no parameters. It will pre-bake the currently assigned sprite to the surface. Remember, that baking may take some milliseconds, depending on the size of the sprite and the number of frames.
 
 ### Code
 
@@ -44,3 +52,6 @@ else
 ```
 
 You see, it is as easy as a handful lines of code to activate outlining for any of your objects. The real magic happens of course in the `outline_drawer` and the shader itself.
+
+For you, as the end user of these objects, this means, that you can simply drag one of these to your scene and are done!
+
