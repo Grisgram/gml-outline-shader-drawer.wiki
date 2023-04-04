@@ -1,7 +1,7 @@
 ## Object hierarchy
 `OutlineObjectBaked` is a child object of `OutlineObject`, so they share the same variable definitions and behave identical.
 
-Details about the difference (in other words: What does `OutlineObjectBaked` offer more than `OutlineObject`?) at the end of the page.
+Details about the difference (in other words: What does `OutlineObjectBaked` offer more than `OutlineObject`?) a bit below.
 
 ## Variable definitions
 Both of these objects implement an `outline_drawer` and offer these instance variables:
