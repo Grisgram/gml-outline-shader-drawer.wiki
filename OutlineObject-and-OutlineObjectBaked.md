@@ -20,8 +20,7 @@ Both of these objects implement an `outline_drawer` and offer these instance var
 |`use_bbox_of_sprite`|`false`|If set, the bbox (collision mask) of the sprite will be used to determine the outline area to draw.<br>See below for detailled explanation|
 |`pulse_active`|`false`|If set, the next three variables will become active. You can create animated flashing effects with those|
 |`pulse_min_strength`<br/>`pulse_max_strength`|`0`|Min/Max strength of the outline while pulsating|
-|`pulse_color_1`|`c_white`|The starting color of the color pulse|
-|`pulse_color_2`|`c_white`|The final color of the color pulse|
+|`pulse_color_1`<br/>`pulse_color_2`|`c_white`|The starting/final color of the color pulse|
 |`pulse_frequency_frames`|`0`|The number of frames for the pulse.<br/>This is the time, the pulse effect will need to go `min->max->min`<br/>(Or `color_1->color_2->color_1` for color pulse)|
 
 ### use_bbox_of_sprite
