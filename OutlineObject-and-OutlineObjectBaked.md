@@ -29,6 +29,14 @@ On the other hand, sometimes the bbox is not as large as the entire sprite, some
 
 Depending on what you do with the sprite at runtime, you should turn this off or on. Roating/Zooming things should have it on. Sprites that only move, but don't rotate or zoom, should turn it off.
 
+## Alpha fading and pulse
+Here are some images that show you how those effects look
+
+| No alpha fading | Active alpha fading | Pulse active |
+|-|-|-|
+|![image](https://user-images.githubusercontent.com/19487451/167878549-e1cea8a9-813e-4a68-b7c9-f051d94b5880.png)|![image](https://user-images.githubusercontent.com/19487451/167878604-0ad44568-cb0f-4d36-aff1-e2b2bf8eef83.png)|![pulse-shader](https://github.com/Grisgram/gml-outline-shader-drawer/assets/19487451/1190d596-e696-4b14-8206-df3c952b1e8d)|
+
+
 ## OutlineObjectBaked
 This object allows "pre-baking" of the outline effect, which means, upon creation it will render all frames of the sprite to a surface with the outline already applied. This makes creating such an object a bit slower, but gives you in return a huge performance increase when you activate the outline drawing, as the shader will not get active. All the outlines have already been drawn.
 
