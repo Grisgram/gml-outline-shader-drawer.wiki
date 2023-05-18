@@ -18,7 +18,7 @@ __Contained Files in the package__
 |-|-|
 |`outline_drawer` (Script) | This is the class that will activate the shader. |
 |`OutlineObject` (Object)  | This is a basic implementation of the outline_drawer.<br>The object holds some instance variables and can be used as a base object in your project.<br>All children of this will be able to draw themselves outlined. |
-|`OutlineObjectBaked` (Object) | A child of `OutlineObject`, but it will prebake all frames of the sprite, so rendering is faster, at the cost of flexibility. All pulse features will not work with this object |
+|`OutlineObjectBaked` (Object) | A child of `OutlineObject`, but it will prebake all frames of the sprite, so rendering is faster, at the cost of flexibility. All pulse features will not work with this object. |
 |`shd_outline` (Shader) | This is the shader code that performs the outlining.|
 
 More Details here: \[ [[OutlineObject]] \] \[ [[outline_drawer]] \]
