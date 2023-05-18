@@ -6,7 +6,7 @@ Details about the difference (in other words: What does `OutlineObjectBaked` off
 ## Variable definitions
 Both of these objects implement an `outline_drawer` and offer these instance variables:
 
-![image](https://user-images.githubusercontent.com/19487451/229839363-1b0e86c5-4912-4d14-a563-5949c558c122.png)
+![image](https://github.com/Grisgram/gml-outline-shader-drawer/assets/19487451/93635d5a-eac8-4000-847c-652da4271b9c)
 
 |Variable|Default|Description|
 |---|---|---|
@@ -18,6 +18,9 @@ Both of these objects implement an `outline_drawer` and offer these instance var
 |`outline_always`|`false`|If set, the object will always be drawn outlined, no matter what.<br>Activating this, will cause the `outline_on_mouse_over` to be ignored|
 |`outline_on_mouse_over`|`true`|If set, the object will only be drawn outlined, when the mouse touches it|
 |`use_bbox_of_sprite`|`false`|If set, the bbox (collision mask) of the sprite will be used to determine the outline area to draw.<br>See below for detailled explanation|
+|`pulse_active`|`false`|If set, the next three variables will become active. You can create animated flashing effects with those|
+|`pulse_min_strength`<br/>`pulse_max_strength`|`0`|Min/Max strength of the outline while pulsating|
+|`pulse_frequency_frames`|`0`|The number of frames for the pulse. This is the time, the pulse effect will need to go `min->max->min`|
 
 ### use_bbox_of_sprite
 This setting needs a bit explanation. By default, the `OutlineDrawer` will use the entire frame size of the sprite to render the outline. However, this fails, when you start rotating or zooming or otherwise manipulating the sprite, because it will always consider only the "base" dimensions of the frame.
