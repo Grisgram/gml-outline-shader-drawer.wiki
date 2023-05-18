@@ -32,10 +32,13 @@ Depending on what you do with the sprite at runtime, you should turn this off or
 ## Alpha fading and pulse
 Here are some images that show you how those effects look
 
-| No alpha fading | Active alpha fading | Pulse active |
-|-|-|-|
+| No alpha fading | Active alpha fading |
+|-|-|
 |![image](https://user-images.githubusercontent.com/19487451/167878549-e1cea8a9-813e-4a68-b7c9-f051d94b5880.png)|![image](https://user-images.githubusercontent.com/19487451/167878604-0ad44568-cb0f-4d36-aff1-e2b2bf8eef83.png)|![pulse-shader](https://github.com/Grisgram/gml-outline-shader-drawer/assets/19487451/1190d596-e696-4b14-8206-df3c952b1e8d)|
 
+| Pulse with strength | Pulse with color |
+|-|-|
+|![pulse-shader](https://github.com/Grisgram/gml-outline-shader-drawer/assets/19487451/1190d596-e696-4b14-8206-df3c952b1e8d)|![pulse-shader-color](https://github.com/Grisgram/gml-outline-shader-drawer/assets/19487451/08218aa3-d9cd-4c1a-9883-7eff733a94f0)|
 
 ## OutlineObjectBaked
 This object allows "pre-baking" of the outline effect, which means, upon creation it will render all frames of the sprite to a surface with the outline already applied. This makes creating such an object a bit slower, but gives you in return a huge performance increase when you activate the outline drawing, as the shader will not get active. All the outlines have already been drawn.
