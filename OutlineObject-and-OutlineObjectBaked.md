@@ -6,7 +6,7 @@ Details about the difference (in other words: What does `OutlineObjectBaked` off
 ## Variable definitions
 Both of these objects implement an `outline_drawer` and offer these instance variables:
 
-![image](https://github.com/Grisgram/gml-outline-shader-drawer/assets/19487451/93635d5a-eac8-4000-847c-652da4271b9c)
+![image](https://github.com/Grisgram/gml-outline-shader-drawer/assets/19487451/180d5753-287e-47ff-b62a-88051675b14a)
 
 |Variable|Default|Description|
 |---|---|---|
@@ -20,7 +20,9 @@ Both of these objects implement an `outline_drawer` and offer these instance var
 |`use_bbox_of_sprite`|`false`|If set, the bbox (collision mask) of the sprite will be used to determine the outline area to draw.<br>See below for detailled explanation|
 |`pulse_active`|`false`|If set, the next three variables will become active. You can create animated flashing effects with those|
 |`pulse_min_strength`<br/>`pulse_max_strength`|`0`|Min/Max strength of the outline while pulsating|
-|`pulse_frequency_frames`|`0`|The number of frames for the pulse. This is the time, the pulse effect will need to go `min->max->min`|
+|`pulse_color_1`|`c_white`|The starting color of the color pulse|
+|`pulse_color_2`|`c_white`|The final color of the color pulse|
+|`pulse_frequency_frames`|`0`|The number of frames for the pulse.<br/>This is the time, the pulse effect will need to go `min->max->min`<br/>(Or `color_1->color_2->color_1` for color pulse)|
 
 ### use_bbox_of_sprite
 This setting needs a bit explanation. By default, the `OutlineDrawer` will use the entire frame size of the sprite to render the outline. However, this fails, when you start rotating or zooming or otherwise manipulating the sprite, because it will always consider only the "base" dimensions of the frame.
