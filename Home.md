@@ -21,4 +21,4 @@ __Contained Files in the package__
 |`OutlineObjectBaked` (Object) | A child of `OutlineObject`, but it will prebake all frames of the sprite, so rendering is faster, at the cost of flexibility. All pulse features will not work with this object. |
 |`shd_outline` (Shader) | This is the shader code that performs the outlining.|
 
-More Details here: \[ [[OutlineObject]] \] \[ [[outline_drawer]] \]
+More Details here: \[ [[OutlineObject and OutlineObjectBaked]] \] \[ [[outline_drawer]] \]
